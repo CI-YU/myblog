@@ -32,6 +32,10 @@ menu:
       name: Archives
       url: /archives/
       weight: 60
+    - identifier: Privacy
+      name: Privacy
+      url: /privacy-policy/blog/
+      weight: 70
 
 outputs:
     home:
