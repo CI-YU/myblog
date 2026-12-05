@@ -20,6 +20,10 @@ menu:
       name: SoftSkills
       url: /softskills/
       weight: 30
+    - identifier: MoneyTools
+      name: Money Tools
+      url: https://money.ci-yu.top/zh-tw/
+      weight: 35
     - identifier: Search
       name: Search
       url: /search/
@@ -46,7 +50,7 @@ params:
   env: production
   homeInfoParams:
     Title: "Hi there \U0001F44B"
-    Content: 分享技術與有趣的事物
+    Content: 分享技術與有趣的事物。我也做了一系列免費、在瀏覽器中計算的[理財與接案計算機](https://money.ci-yu.top/zh-tw/)，包括房貸、複利、退休與接案時薪。
   socialIcons:
     - name: github
       url: "https://github.com/CI-YU"
