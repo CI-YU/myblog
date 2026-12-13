@@ -1,7 +1,7 @@
 ---
 title: "Dockerslow"
 date: 2024-05-05T01:24:52+08:00
-draft: false
+draft: true
 tags: ["docker","dotnet"]
 ---
 # dotnet 6 部署到docker忽然變很慢
