@@ -64,7 +64,7 @@ params:
   mainSections:
     - flutter
     - drafts
-    - softpower
+    - softskills
     - dotnet
     - posts
   assets: 
