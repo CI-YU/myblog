@@ -1,7 +1,7 @@
 ---
 title: "2023ITHelp 培養對業務和市場的敏銳觸覺"
 date: 2023-09-27T00:20:24+08:00
-draft: false
+draft: true
 tags: ["2023鐵人賽","軟實力"]
 ---
 

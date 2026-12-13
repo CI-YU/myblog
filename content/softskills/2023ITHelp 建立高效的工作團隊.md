@@ -1,7 +1,7 @@
 ---
 title: "2023ITHelp 建立高效的工作團隊"
 date: 2023-09-22T00:14:31+08:00
-draft: false
+draft: true
 tags: ["2023鐵人賽","軟實力"]
 ---
 前言
