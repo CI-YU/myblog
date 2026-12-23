@@ -3,7 +3,6 @@ title: "Ollama、LM Studio 與 llama.cpp 怎麼選？我用起來的實際差別
 date: 2026-12-23T19:37:00+08:00
 draft: false
 tags: ["AI", "LLM", "Ollama", "LM Studio", "llama.cpp"]
-description: "本機跑 LLM 該用 Ollama、LM Studio 還是 llama.cpp？從我開 API 給其他人測試的使用情境出發，整理三者現在的差別、幾個過時說法，以及開 Port 時要注意的事。"
 ---
 
 最近在整理本機跑大型語言模型（LLM）的經驗，順手翻了幾篇 Ollama、LM Studio 和 llama.cpp 的比較文，發現不少內容還停在舊版本，剛接觸本機模型的人很容易被誤導。
