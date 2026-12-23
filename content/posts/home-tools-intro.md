@@ -3,7 +3,6 @@ title: "我的第二個 side project：Home Tools，用公開資料算出各州�
 date: 2026-12-13T21:50:00+08:00
 draft: false
 tags: ["side project","Astro","開放資料","Home Tools"]
-description: "介紹 Home Tools（home.ci-yu.top）：以美國各州公開資料為基礎的居家花費計算機，包含太陽能回本、電費、熱泵、油漆和地板用量等。分享資料來源、架構和做法。"
 ---
 
 繼 [Money Tools](/posts/money-tools-intro/) 之後，我做了第二個計算機網站：**[Home Tools](https://home.ci-yu.top/)**。這次的主題是居家花費：裝太陽能多久回本、一個月電費大概多少、換冷氣或熱水器要花多少錢、刷一面牆要買幾桶油漆。

@@ -3,7 +3,6 @@ title: "我做了一個理財計算機網站 Money Tools：純前端、不上傳
 date: 2026-12-13T21:40:00+08:00
 draft: false
 tags: ["side project","Astro","理財","Money Tools"]
-description: "介紹我的 side project Money Tools（money.ci-yu.top）：近 80 個理財與接案計算機，全部在瀏覽器裡計算。分享做這個網站的原因、技術選擇，以及台灣專屬的薪水、健保、所得稅工具。"
 ---
 
 最近我除了工作，也開始做一個 side project：**[Money Tools](https://money.ci-yu.top/zh-tw/)**，一個免費的理財與接案計算機網站。這篇介紹它能做什麼、為什麼要做，以及背後的一些技術選擇。
