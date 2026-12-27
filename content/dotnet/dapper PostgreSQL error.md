@@ -3,6 +3,9 @@ title: "Dapper PostgreSQL Error"
 date: 2023-11-24T22:09:49+08:00
 draft: false
 tags: ["dotnet6","PostgreSQL"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 # 問題
 當使用dapper呼叫postgresql時後,需要在in裡面查詢一批陣列會遇到下方的錯誤訊息

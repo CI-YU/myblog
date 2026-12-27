@@ -32,10 +32,14 @@ menu:
       name: Archives
       url: /archives/
       weight: 60
-    - identifier: Privacy
-      name: Privacy
-      url: /privacy-policy/blog/
+    - identifier: About
+      name: About
+      url: /about/
       weight: 70
+
+# 只用標籤；沒有 categories，避免產生空白分類頁
+taxonomies:
+  tag: tags
 
 outputs:
     home:
@@ -55,11 +59,11 @@ params:
   ShowBreadCrumbs: true
   # 顯示文章大綱
   # showtoc: true
-  hidefooter: true
+  footer:
+    text: "[關於我](/about/) · [聯絡方式](/contact/) · [隱私權政策](/privacy/)"
   ShowCodeCopyButtons: true
   mainSections:
     - flutter
-    - drafts
     - softskills
     - dotnet
     - posts

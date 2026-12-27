@@ -4,4 +4,7 @@ layout: "search" # is necessary
 # description: "Description for Search"
 summary: "search"
 placeholder: "搜尋文章關鍵字"
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---

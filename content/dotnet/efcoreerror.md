@@ -3,6 +3,9 @@ title: "dotnet ef Error"
 date: 2024-09-06T23:23:56+08:00
 draft: false
 tags: ["dotnet8", "EFCore"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 當使用者使用 dotnet cli 輸入 ef core 指令時會遇到下列錯誤訊息時，肯定會很納悶為什麼會錯誤。

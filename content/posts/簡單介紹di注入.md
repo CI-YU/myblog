@@ -3,6 +3,9 @@ title: "簡單介紹di注入"
 date: 2024-11-12T00:08:55+08:00
 draft: false
 tags: ["面試"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 c#di 注入有三種生命週期,Transient,Scoped,Singleton,如下表所述
