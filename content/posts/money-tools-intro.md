@@ -3,6 +3,9 @@ title: "我做了一個理財計算機網站 Money Tools：純前端、不上傳
 date: 2026-12-13T21:40:00+08:00
 draft: false
 tags: ["side project","Astro","理財","Money Tools"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 > **2026 年 12 月更新：Money Tools 已經下架。** 原因是大部分頁面沒有被 Google 收錄：當時一口氣開了大量語系，頁面的內容深度和本地化品質不足。以下保留原本的介紹，作為紀錄。

@@ -1,5 +1,6 @@
 baseURL : 'https://ci-yu.top'
-languageCode : 'en-us'
+languageCode : 'zh-TW'
+defaultContentLanguage: zh-tw
 title : 'CI-YU Blog'
 paginate : 10
 theme : "PaperMod"

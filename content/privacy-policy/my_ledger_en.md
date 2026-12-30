@@ -2,6 +2,7 @@
 title: "Privacy Policy"
 date: 2026-05-27
 searchHidden: true
+htmlLang: en
 ---
 
 Thank you for using "My Ledger". This Privacy Policy explains how this application handles your data.
