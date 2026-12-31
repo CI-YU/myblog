@@ -3,7 +3,13 @@ title: dotnet6 Moq範例
 date: 2022-10-09T02:39:15+08:00
 draft: false
 tags: ["2022鐵人賽"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
+
+> 這是 2022 年的舊文，內容已整理到新版：[HttpClient 單元測試：程式會呼叫外部 API，該怎麼測？]({{< relref "鐵人賽-net6-HttpClient單元測試範例.md" >}})。
+
 ### 目的
 進行單元測試時，可以隔絕依賴的項目。
 

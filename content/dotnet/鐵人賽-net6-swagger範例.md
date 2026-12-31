@@ -3,7 +3,13 @@ title: dotnet6 swagger範例
 date: 2022-09-26T00:10:22+08:00
 draft: false
 tags: ["2022鐵人賽"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
+
+> 這是 2022 年的舊文，內容已整理到新版：[在 Swagger UI 測試需要 JWT 的 API：.NET 10 內建 OpenAPI 的設定方式]({{< relref "鐵人賽-net6-swagger授權.md" >}})。
+
 ### 目的
 每次要使用swaggerUI時候範例總是各式各樣，千奇百怪，下列範例是使用官方預設的Swashbuckle套件來教學。
 

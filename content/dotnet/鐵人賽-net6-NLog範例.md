@@ -3,7 +3,13 @@ title: dotnet6 NLog範例
 date: 2022-10-08T01:39:15+08:00
 draft: false
 tags: ["2022鐵人賽"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
+
+> 這是 2022 年的舊文，內容已整理到新版：[NLog 和 Serilog 怎麼選？從設定到 Log 要送去哪裡]({{< relref "鐵人賽-net6-Serilog進階範例.md" >}})。
+
 ### 目的
 在webapi專案下使用NLog套件
 
