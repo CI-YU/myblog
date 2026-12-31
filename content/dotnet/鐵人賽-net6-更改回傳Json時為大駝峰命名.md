@@ -3,7 +3,13 @@ title: dotnet6 更改回傳Json時為大駝峰命名
 date: 2022-09-30T09:00:14+08:00
 draft: false
 tags: ["2022鐵人賽"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
+
+> 這是 2022 年的舊文，內容已整理到新版：[Newtonsoft.Json 換成 System.Text.Json：中文變成 Unicode，LINE 串接也跟著異常]({{< relref "鐵人賽-net6-Text.Json序列化範例.md" >}})。
+
 ### 目的
 將預設回傳的Camel-Case(temperatureCelsius)改為Pascal Case(TemperatureCelsius)
 
