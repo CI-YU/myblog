@@ -11,7 +11,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const SITE = 'https://ci-yu.top';
+const SITE = 'https://www.ci-yu.top';
 const staticDir = join(dirname(fileURLToPath(import.meta.url)), '..', 'static');
 const keyFile = readdirSync(staticDir).find((f) => /^[0-9a-f]{32}\.txt$/.test(f));
 if (!keyFile) throw new Error('No IndexNow key file (static/<32 hex>.txt) found');

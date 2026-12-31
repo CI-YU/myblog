@@ -1,4 +1,4 @@
-baseURL : 'https://ci-yu.top'
+baseURL : 'https://www.ci-yu.top'
 languageCode : 'zh-TW'
 defaultContentLanguage: zh-tw
 title : 'CI-YU Blog'
@@ -49,6 +49,9 @@ outputs:
         - JSON
 params:
   env: production
+  # 首頁的 <title>；其他頁面仍使用「文章標題 | CI-YU Blog」
+  homeTitle: "CI-YU Blog｜.NET 後端、AI 開發與技術管理筆記"
+  description: "後端工程師 CI-YU 的技術部落格，分享 .NET 與 C# 的實作和踩坑紀錄、AI 協作開發的經驗、工程團隊的溝通與管理，以及自己做 Side Project 的過程。"
   homeInfoParams:
     Title: "Hi there \U0001F44B"
     Content: 分享技術與有趣的事物。

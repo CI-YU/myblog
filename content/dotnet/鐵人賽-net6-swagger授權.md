@@ -3,6 +3,7 @@ title: "在 Swagger UI 測試需要 JWT 的 API：.NET 10 內建 OpenAPI 的設�
 date: 2022-09-27T00:51:18+08:00
 lastmod: 2026-12-31T10:00:00+08:00
 draft: false
+summary: "用 .NET 10 內建的 OpenAPI 搭配 Swagger UI 測試需要 JWT 的 API，讓鎖頭只出現在需要登入的 API，並說明正式環境該隱藏還是只開放內部網路。"
 tags: ["2022鐵人賽", "Swagger", "OpenAPI", "JWT"]
 ---
 

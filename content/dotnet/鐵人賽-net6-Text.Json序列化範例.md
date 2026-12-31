@@ -3,6 +3,7 @@ title: "Newtonsoft.Json 換成 System.Text.Json：中文變成 Unicode，LINE �
 date: 2022-09-28T00:02:35+08:00
 lastmod: 2026-12-31T12:00:00+08:00
 draft: false
+summary: "從 Newtonsoft.Json 換成 System.Text.Json 後，中文變成 Unicode，LINE 串接也跟著異常。說明簽章驗證失敗的原因、正確的做法，以及其他轉換時容易少資料的差異。"
 tags: ["2022鐵人賽", "System.Text.Json", "Newtonsoft.Json", "LINE"]
 ---
 

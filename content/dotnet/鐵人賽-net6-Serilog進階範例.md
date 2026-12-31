@@ -3,6 +3,7 @@ title: "NLog 和 Serilog 怎麼選？從設定到 Log 要送去哪裡"
 date: 2022-10-07T05:39:15+08:00
 lastmod: 2026-12-30T23:30:00+08:00
 draft: false
+summary: "NLog 和 Serilog 該選哪一套？比較兩者的設定方式與常見錯誤，並說明結構化 Log 怎麼寫、如何避免記錄到密碼，以及何時需要 Exceptionless、Elastic APM 或 Grafana。"
 tags: ["2022鐵人賽", "Serilog", "NLog", "Exceptionless"]
 ---
 

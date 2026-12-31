@@ -3,6 +3,7 @@ title: "HttpClient 單元測試：程式會呼叫外部 API，該怎麼測？"
 date: 2022-10-10T02:39:15+08:00
 lastmod: 2026-12-30T12:00:00+08:00
 draft: false
+summary: "程式會呼叫外部 API 時，單元測試該怎麼寫？用假的 HttpMessageHandler 測試成功、錯誤狀態碼、逾時與重試，並說明為什麼要用 IHttpClientFactory 管理連線。"
 tags: ["2022鐵人賽", "單元測試", "HttpClient", "面試"]
 ---
 
