@@ -3,6 +3,9 @@ title: dotnet6 MailKit範例
 date: 2022-09-19T15:38:35+08:00
 draft: false
 tags: ["2022鐵人賽"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 ### 目的
 使用gmail寄信

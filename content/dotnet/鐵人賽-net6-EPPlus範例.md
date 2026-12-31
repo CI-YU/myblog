@@ -3,6 +3,9 @@ title: dotnet6 EPPlus範例
 date: 2022-10-01T00:39:15+08:00
 draft: false
 tags: ["2022鐵人賽"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 ### 目的
 將資料匯出成excel

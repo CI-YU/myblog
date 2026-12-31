@@ -3,6 +3,9 @@ title: dotnet6 Bogus範例
 date: 2022-09-23T09:00:13+08:00
 draft: false
 tags: ["2022鐵人賽"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 ### 目的
 快速且簡單的製造假資料

@@ -3,6 +3,9 @@ title: dotnet6 Telegram.Bot範例
 date: 2022-09-25T09:38:35+08:00
 draft: false
 tags: ["2022鐵人賽"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 ### 目的
 使用telegram做聊天機器人

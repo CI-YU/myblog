@@ -3,6 +3,9 @@ title: dotnet6 Dapper範例
 date: 2022-10-02T01:39:15+08:00
 draft: false
 tags: ["2022鐵人賽"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 ### 目的
 透過dapper對db做查詢，為了降低門檻採用SQLite當範例資料庫。

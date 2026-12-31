@@ -3,6 +3,9 @@ title: dotnet6 EPPlus圖表範例
 date: 2022-10-02T00:00:15+08:00
 draft: false
 tags: ["2022鐵人賽"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 ### 目的
 使用epplus製作長條圖

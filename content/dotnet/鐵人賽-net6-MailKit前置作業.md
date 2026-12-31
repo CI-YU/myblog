@@ -3,6 +3,9 @@ title: dotnet6 MailKit前置作業
 date: 2022-09-18T15:39:15+08:00
 draft: false
 tags: ["2022鐵人賽"]
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 ### 目的
 前往google帳號設定OAuth，才能使用google帳號寄信
